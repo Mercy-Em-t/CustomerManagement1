@@ -1,0 +1,36 @@
+{
+  "name": "salesbrain-engine",
+  "version": "1.0.0",
+  "description": "SalesBrain multi-tenant AI sales engine",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mercy-Em-t/CustomerManagement1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.14",
+    "supertest": "^6.3.4"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  },
+  "bugs": {
+    "url": "https://github.com/Mercy-Em-t/CustomerManagement1/issues"
+  },
+  "homepage": "https://github.com/Mercy-Em-t/CustomerManagement1#readme"
+}
